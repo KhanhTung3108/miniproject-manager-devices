@@ -1,0 +1,36 @@
+# Environment & sensitive configuration
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+logs/
+
+# Cache & temporary files
+/cache/
+/tmp/
+*.tmp
+*.temp
+
+# IDE
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Dependencies
+/vendor/
+/node_modules/
+
+# Backup files
+*.bak
+*.old
+*.swp
+
+# Local database files
+*.sqlite
+*.sqlite3
