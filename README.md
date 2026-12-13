@@ -36,9 +36,5 @@
 - Quản lý trạng thái: Chờ xử lý, Đang xử lý, Hoàn thành.
 - Đồng bộ trạng thái thiết bị với quá trình bảo trì.
 
-### Quản lý tài khoản
-- Đăng nhập và đăng xuất.
-- Phân quyền Admin và Employee.
-
 ## 3. Mục tiêu dự án
 Thực hành và củng cố kiến thức về PHP thuần, PDO, MySQL và xây dựng ứng dụng web quản lý dữ liệu với các chức năng CRUD.
